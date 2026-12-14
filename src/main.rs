@@ -117,11 +117,33 @@
 //     println!("updated Name: {}", name);
 // }
 
-fn main() {
-    let name: &str = "Tanvir";
-    let country: &str = "Bangladesh";
+// fn main() {
+//     let name: &str = "Tanvir";
+//     let country: &str = "Bangladesh";
 
-    println!("Name: {}", name);
-    println!("Country: {}", country);
+//     println!("Name: {}", name);
+//     println!("Country: {}", country);
+// }
+
+// সহজ উদাহরণ : 
+// String
+
+// নিজের একটি খাতা আছে। তুমি চাইলে তাতে নতুন লেখা যোগ করতে পারো।
+
+// &str
+
+// অন্যের খাতার লেখা শুধু দেখতে পারছ। নিজে সেই Text পরিবর্তন করতে পারছ না।
+// Tuple
+// Array
+// Vector
+// fn main(){
+//     let marks:[i32;4] = [80,90,75,95];
+//     println!("Marks: {:?}", marks);
+//     println!("Total Elements: {}", marks.len());
+// }
+fn main(){
+    let marks = [80,90,75,95];
+    for (mark,index) in marks.iter().enumerate(){
+        println!("Mark {}: {}", index+1, mark);
+    }
 }
-
