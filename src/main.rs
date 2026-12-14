@@ -110,7 +110,18 @@
 // মনে রাখবে:
 // - char লিখতে Single Quote ' ' ব্যবহার করতে হয়।
 // - String লিখতে Double Quote " " ব্যবহার করতে হয়।
-fn main(){
-    let name = String::from("Tanvir");
+// fn main(){
+//     let mut name = String::from("Tanvir");
+//     println!("Name: {}", name);
+//     name.push_str(" Khan");
+//     println!("updated Name: {}", name);
+// }
+
+fn main() {
+    let name: &str = "Tanvir";
+    let country: &str = "Bangladesh";
+
     println!("Name: {}", name);
+    println!("Country: {}", country);
 }
+
